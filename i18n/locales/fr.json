@@ -11,7 +11,7 @@
   "hero": {
     "name": "Daniel Saadia",
     "role": "Tech Lead TypeScript",
-    "intro": "Je développe en full stack dans l’écosystème TypeScript depuis 2015, à Paris. En freelance, j’interviens sur l’architecture, la montée en compétence des équipes, la livraison de code et les agents en production."
+    "intro": "Ingénieur freelance à Paris, je construis des applications web TypeScript depuis 2015. J’encadre des équipes, je reste dans le code, et je construis des workflows et outils agentiques qui tournent en production."
   },
   "sections": {
     "openSource": "Open source",
@@ -41,10 +41,10 @@
       "period": "2021 — Présent",
       "company": "Keolis, Paris",
       "role": "Tech Lead, freelance",
-      "summary": "Responsable front et API d’une application de visualisation du réseau de transport, développée de zéro. Utilisée chaque jour par plus de 10 réseaux (10 à 80 opérateurs par réseau) et pour les appels d’offres. Visualisation de données avec ECharts, cartes interactives Mapbox exigeantes en performance. Équipe de 4 développeurs web avec l’équipe data Databricks.",
+      "summary": "Front et API construits de zéro pour une application de visualisation de réseaux de transport utilisée chaque jour par plus de 10 réseaux (10 à 80 opérateurs chacun) et les appels d’offres. ECharts, cartes Mapbox exigeantes en performance, équipe de 4 développeurs web avec l’équipe data Databricks.",
       "highlights": [
-        "En production, un agent LangChain transforme un prompt utilisateur en indicateurs opérationnels sur mesure directement dans l’application.",
-        "Tout le cycle de développement passe par Lumpcode : chaque feature part d’un ticket, et un workflow agentique ouvre la pull request jusqu’à la production, avec des workflows dédiés aux bugs et aux refactors."
+        "Un agent LangChain transforme un prompt utilisateur en indicateurs opérationnels sur mesure dans l’application.",
+        "Lumpcode pilote le cycle de développement : chaque feature part d’un ticket, et un workflow agentique ouvre la pull request jusqu’à la production (avec des workflows dédiés aux bugs et aux refactors)."
       ]
     },
     {

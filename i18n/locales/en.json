@@ -11,7 +11,7 @@
   "hero": {
     "name": "Daniel Saadia",
     "role": "Lead Software Engineer",
-    "intro": "Building full-stack TypeScript software since 2015, based in Paris. I work freelance across architecture, team growth, hands-on delivery, and agentic systems in production."
+    "intro": "I’m a freelance engineer in Paris, building TypeScript web apps since 2015. I lead teams, stay hands-on in the code, and build agentic workflows and tools that ship to production."
   },
   "sections": {
     "openSource": "Open source",
@@ -41,10 +41,10 @@
       "period": "2021 — Present",
       "company": "Keolis (SNCF subsidiary), Paris",
       "role": "Lead Software Engineer, freelance",
-      "summary": "Owner of the frontend and API for a transport-network data visualization app built from scratch. Used daily by 10+ city networks (10–80 operators each) and for marketing tenders. Data visualizations with ECharts, performance-heavy interactive maps with Mapbox. Team of 4 web developers working closely with the Databricks data team.",
+      "summary": "Built the frontend and API from scratch for a transport-network data visualization app used daily by 10+ city networks (10–80 operators each) and marketing tenders. ECharts, performance-heavy Mapbox maps, and a team of 4 web developers working with the Databricks data team.",
       "highlights": [
-        "In production, a LangChain agent turns a user prompt into custom operational indicators directly inside the app.",
-        "The whole development lifecycle runs through Lumpcode: each feature becomes a ticket, and an agentic workflow opens the pull request through to production, with dedicated workflows for bugs and refactors."
+        "A LangChain agent turns user prompts into custom operational indicators directly inside the app.",
+        "Lumpcode runs the development lifecycle: each feature becomes a ticket, and an agentic workflow opens the pull request through to production (with separate workflows for bugs and refactors)."
       ]
     },
     {
