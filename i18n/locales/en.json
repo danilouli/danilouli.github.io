@@ -11,7 +11,7 @@
   "hero": {
     "name": "Daniel Saadia",
     "role": "Lead Software Engineer",
-    "intro": "Freelance engineer in Paris, building TypeScript apps since 2015. I design the architecture, grow teams, and set up agentic development workflows built to keep code clean, maintainable, and easy to review."
+    "intro": "Freelance engineer in Paris since 2015. I design the architecture, grow teams, and set up agentic development workflows built to keep code clean, maintainable, and easy to review."
   },
   "sections": {
     "openSource": "Open source",
@@ -22,7 +22,7 @@
   "openSource": [
     {
       "name": "Lumpcode",
-      "description": "Git-first software factory for developers. Git is the only gate and source of truth — workflows run from ticket to pull request, through to production. Used in production to run the full development lifecycle of the Keolis web app.",
+      "description": "Git-first software factory for developers. Git is the only gate and source of truth — workflows run from ticket to pull request, through to production. Used in production across the full development lifecycle of the Keolis app I lead.",
       "links": [
         { "label": "lumpcode.com", "url": "https://lumpcode.com" },
         { "label": "GitHub", "url": "https://github.com/lumpcode/lumpcode" }
