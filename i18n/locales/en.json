@@ -11,7 +11,7 @@
   "hero": {
     "name": "Daniel Saadia",
     "role": "Lead Software Engineer",
-    "intro": "Building full-stack TypeScript software since 2015, based in Paris. I work freelance across architecture, team growth, and hands-on delivery."
+    "intro": "Building full-stack TypeScript software since 2015, based in Paris. I work freelance across architecture, team growth, hands-on delivery, and agentic systems in production."
   },
   "sections": {
     "openSource": "Open source",
@@ -22,7 +22,7 @@
   "openSource": [
     {
       "name": "Lumpcode",
-      "description": "Git-first software factory for developers. Git is the only gate and source of truth — workflows run from ticket to pull request, through to production.",
+      "description": "Git-first software factory for developers. Git is the only gate and source of truth — workflows run from ticket to pull request, through to production. Used in production to run the full development lifecycle of the Keolis web app.",
       "links": [
         { "label": "lumpcode.com", "url": "https://lumpcode.com" },
         { "label": "GitHub", "url": "https://github.com/lumpcode/lumpcode" }
@@ -41,7 +41,11 @@
       "period": "2021 — Present",
       "company": "Keolis (SNCF subsidiary), Paris",
       "role": "Lead Software Engineer, freelance",
-      "summary": "Owner of the frontend and API for a transport-network data visualization app built from scratch. Used daily by 10+ city networks (10–80 operators each) and for marketing tenders. Data visualizations with ECharts, performance-heavy interactive maps with Mapbox. Team of 4 web developers working closely with the Databricks data team."
+      "summary": "Owner of the frontend and API for a transport-network data visualization app built from scratch. Used daily by 10+ city networks (10–80 operators each) and for marketing tenders. Data visualizations with ECharts, performance-heavy interactive maps with Mapbox. Team of 4 web developers working closely with the Databricks data team.",
+      "highlights": [
+        "Prompt-to-indicator agent: LangChain agent turning a user prompt into custom operational indicators, running in production.",
+        "Agentic software factory: Lumpcode runs every workflow on the app — each feature becomes a ticket, and an agentic workflow opens the pull request through to production (with dedicated workflows for bugs and refactors)."
+      ]
     },
     {
       "period": "2020 — 2021",

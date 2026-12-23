@@ -253,6 +253,21 @@ button:focus-visible {
   max-width: 58ch;
 }
 
+.work-highlights {
+  margin: 10px 0 0;
+  padding-left: 18px;
+  max-width: 58ch;
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.work-highlights li::marker {
+  color: var(--ink-tertiary);
+}
+
 .background-note {
   margin: 28px 0 0;
   padding-top: 20px;

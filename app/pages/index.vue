@@ -25,6 +25,7 @@ interface WorkItem {
   company: string
   role: string
   summary: string
+  highlights: string[]
 }
 
 const openSourceItems = computed<OpenSourceItem[]>(() => {
@@ -46,6 +47,7 @@ const workItems = computed<WorkItem[]>(() => {
     company: rt(item.company),
     role: rt(item.role),
     summary: rt(item.summary),
+    highlights: (item.highlights || []).map((entry: any) => rt(entry)),
   }))
 })
 
@@ -100,6 +102,9 @@ const postHref = (path: string) => {
             <h3 class="work-company">{{ item.company }}</h3>
             <p class="work-role">{{ item.role }}</p>
             <p class="work-summary">{{ item.summary }}</p>
+            <ul v-if="item.highlights.length > 0" class="work-highlights">
+              <li v-for="(highlight, idx) in item.highlights" :key="idx">{{ highlight }}</li>
+            </ul>
           </div>
         </article>
       </div>
