@@ -88,6 +88,7 @@ button:focus-visible {
   align-items: center;
   gap: 20px;
   font-size: 0.9rem;
+  margin-left: auto;
 }
 
 .nav-link {

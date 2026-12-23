@@ -13,6 +13,7 @@ const { data: posts } = await useAsyncData(
 
 const hasPosts = computed(() => (posts.value?.length ?? 0) > 0)
 const isPostsRoute = computed(() => route.path.includes('/posts'))
+const showBrand = computed(() => isPostsRoute.value)
 
 const saveLocale = (code: 'en' | 'fr') => {
   if (import.meta.client) {
@@ -26,7 +27,7 @@ const saveLocale = (code: 'en' | 'fr') => {
 <template>
   <header class="site-header">
     <div class="shell header-inner">
-      <NuxtLink :to="localePath('/')" class="brand">Daniel Saadia</NuxtLink>
+      <NuxtLink v-if="showBrand" :to="localePath('/')" class="brand">Daniel Saadia</NuxtLink>
       <nav class="header-nav" :aria-label="t('nav.switchLabel')">
         <NuxtLink
           v-if="hasPosts"
