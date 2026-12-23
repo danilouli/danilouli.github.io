@@ -11,7 +11,7 @@
   "hero": {
     "name": "Daniel Saadia",
     "role": "Tech Lead TypeScript",
-    "intro": "Développeur freelance basé à Paris, je développe depuis 2015. Je conçois l’architecture, fais monter les équipes en compétence et mets en place des workflows agentiques qui ne sacrifient ni la qualité ni la relecture."
+    "intro": "Développeur freelance basé à Paris, je développe depuis 2015.\nJe conçois l’architecture, fais monter les équipes en compétence et mets en place des workflows agentiques qui ne sacrifient ni la qualité ni la relecture."
   },
   "sections": {
     "openSource": "Open source",

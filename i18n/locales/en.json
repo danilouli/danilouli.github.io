@@ -11,7 +11,7 @@
   "hero": {
     "name": "Daniel Saadia",
     "role": "Lead Software Engineer",
-    "intro": "Freelance engineer based in Paris, building software since 2015. I design systems, grow teams, and build agentic dev workflows focused on small reviewable changes that don’t trade code quality for speed."
+    "intro": "Freelance engineer based in Paris, building software since 2015.\nI design systems, grow teams, and build agentic dev workflows focused on small reviewable changes that don’t trade code quality for speed."
   },
   "sections": {
     "openSource": "Open source",
