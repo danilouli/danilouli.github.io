@@ -32,7 +32,8 @@
       "name": "Radius Principle",
       "description": "An AI-assisted coding practice to review the change before agents implement it, with three open source skills.",
       "links": [
-        { "label": "radiusprinciple.com", "url": "https://radiusprinciple.com" }
+        { "label": "radiusprinciple.com", "url": "https://radiusprinciple.com" },
+        { "label": "GitHub", "url": "https://github.com/danilouli/radius-principle" }
       ]
     }
   ],
