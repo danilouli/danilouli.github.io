@@ -22,7 +22,7 @@
   "openSource": [
     {
       "name": "Lumpcode",
-      "description": "Software factory git-first. Git est l’unique barrière et source de vérité : les workflows vont du ticket à la pull request, jusqu’à la production. Utilisée en production sur tout le cycle de développement de l’application que je pilote chez Keolis.",
+      "description": "Software factory git-first. Git est l’unique barrière et source de vérité : les workflows vont du ticket à la pull request, jusqu’à la production. Utilisée avec mon équipe sur tout le cycle de développement de l’application que je pilote chez Keolis.",
       "links": [
         { "label": "lumpcode.com", "url": "https://lumpcode.com" },
         { "label": "GitHub", "url": "https://github.com/lumpcode/lumpcode" }
@@ -30,7 +30,7 @@
     },
     {
       "name": "Radius Principle",
-      "description": "Pratique de développement assisté par IA pour revoir le changement avant que les agents implémentent ; trois skills open source.",
+      "description": "Pratique de développement assisté par IA pour revoir le changement avant que les agents implémentent ; trois skills open source. Utilisée avec mon équipe chez Keolis.",
       "links": [
         { "label": "radiusprinciple.com", "url": "https://radiusprinciple.com" }
       ]
@@ -44,7 +44,7 @@
       "summary": "Front et API construits de zéro pour une application de visualisation de réseaux de transport utilisée chaque jour par plus de 10 réseaux (10 à 80 opérateurs chacun) et les appels d’offres. ECharts, cartes Mapbox exigeantes en performance, équipe de 4 développeurs web avec l’équipe data Databricks.",
       "highlights": [
         "Un agent LangChain transforme un prompt utilisateur en indicateurs opérationnels sur mesure dans l’application.",
-        "Lumpcode pilote le cycle de développement : chaque feature part d’un ticket, et un workflow agentique ouvre la pull request jusqu’à la production (avec des workflows dédiés aux bugs et aux refactors)."
+        "Avec mon équipe, Lumpcode pilote le cycle de développement : chaque feature part d’un ticket, et un workflow agentique ouvre la pull request jusqu’à la production (avec des workflows dédiés aux bugs et aux refactors)."
       ]
     },
     {
