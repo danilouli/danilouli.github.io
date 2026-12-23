@@ -22,7 +22,7 @@
   "openSource": [
     {
       "name": "Lumpcode",
-      "description": "Git-first software factory. Git is the only gate and source of truth — workflows run from ticket to pull request, through to production. Used with my team across the full development lifecycle of the Keolis app I lead.",
+      "description": "Git-first software factory. Git is the only gate and source of truth — workflows run from ticket to pull request, through to production.",
       "links": [
         { "label": "lumpcode.com", "url": "https://lumpcode.com" },
         { "label": "GitHub", "url": "https://github.com/lumpcode/lumpcode" }
@@ -30,7 +30,7 @@
     },
     {
       "name": "Radius Principle",
-      "description": "An AI-assisted coding practice to review the change before agents implement it, with three open source skills. Used with my team at Keolis.",
+      "description": "An AI-assisted coding practice to review the change before agents implement it, with three open source skills.",
       "links": [
         { "label": "radiusprinciple.com", "url": "https://radiusprinciple.com" }
       ]
@@ -44,7 +44,7 @@
       "summary": "Built the frontend and API from scratch for a transport-network data visualization app used daily by 10+ city networks (10–80 operators each) and marketing tenders. ECharts, performance-heavy Mapbox maps, and a team of 4 web developers working with the Databricks data team.",
       "highlights": [
         "A LangChain agent turns user prompts into custom operational indicators directly inside the app.",
-        "My team and I run the development lifecycle through Lumpcode: each feature becomes a ticket, and an agentic workflow opens the pull request through to production (with separate workflows for bugs and refactors)."
+        "My team and I use Lumpcode and Radius Principle across the full development lifecycle: each feature starts as a ticket, changes are reviewed before implementation, and an agentic workflow opens the pull request through to production (with separate workflows for bugs and refactors)."
       ]
     },
     {
