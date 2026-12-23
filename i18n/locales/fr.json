@@ -43,8 +43,8 @@
       "role": "Tech Lead, freelance",
       "summary": "Responsable front et API d’une application de visualisation du réseau de transport, développée de zéro. Utilisée chaque jour par plus de 10 réseaux (10 à 80 opérateurs par réseau) et pour les appels d’offres. Visualisation de données avec ECharts, cartes interactives Mapbox exigeantes en performance. Équipe de 4 développeurs web avec l’équipe data Databricks.",
       "highlights": [
-        "Agent prompt-to-indicator : agent LangChain générant des indicateurs opérationnels sur mesure à partir d’un prompt utilisateur, en production.",
-        "Software factory agentique : Lumpcode pilote chaque workflow de l’application — chaque feature part d’un ticket, et un workflow agentique ouvre la pull request jusqu’à la production (avec des workflows dédiés aux bugs et aux refactors)."
+        "En production, un agent LangChain transforme un prompt utilisateur en indicateurs opérationnels sur mesure directement dans l’application.",
+        "Tout le cycle de développement passe par Lumpcode : chaque feature part d’un ticket, et un workflow agentique ouvre la pull request jusqu’à la production, avec des workflows dédiés aux bugs et aux refactors."
       ]
     },
     {

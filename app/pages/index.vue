@@ -102,9 +102,13 @@ const postHref = (path: string) => {
             <h3 class="work-company">{{ item.company }}</h3>
             <p class="work-role">{{ item.role }}</p>
             <p class="work-summary">{{ item.summary }}</p>
-            <ul v-if="item.highlights.length > 0" class="work-highlights">
-              <li v-for="(highlight, idx) in item.highlights" :key="idx">{{ highlight }}</li>
-            </ul>
+            <p
+              v-for="(highlight, idx) in item.highlights"
+              :key="idx"
+              class="work-detail"
+            >
+              {{ highlight }}
+            </p>
           </div>
         </article>
       </div>

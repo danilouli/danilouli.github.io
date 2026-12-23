@@ -43,8 +43,8 @@
       "role": "Lead Software Engineer, freelance",
       "summary": "Owner of the frontend and API for a transport-network data visualization app built from scratch. Used daily by 10+ city networks (10–80 operators each) and for marketing tenders. Data visualizations with ECharts, performance-heavy interactive maps with Mapbox. Team of 4 web developers working closely with the Databricks data team.",
       "highlights": [
-        "Prompt-to-indicator agent: LangChain agent turning a user prompt into custom operational indicators, running in production.",
-        "Agentic software factory: Lumpcode runs every workflow on the app — each feature becomes a ticket, and an agentic workflow opens the pull request through to production (with dedicated workflows for bugs and refactors)."
+        "In production, a LangChain agent turns a user prompt into custom operational indicators directly inside the app.",
+        "The whole development lifecycle runs through Lumpcode: each feature becomes a ticket, and an agentic workflow opens the pull request through to production, with dedicated workflows for bugs and refactors."
       ]
     },
     {
