@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Daniel Saadia — Lead Software Engineer",
-    "description": "Lead Software Engineer based in Paris. Building full-stack TypeScript software since 2015, freelance, creator of Lumpcode."
+    "description": "Lead Software Engineer in Paris. Building full-stack TypeScript software since 2015, now freelance. Creator of Lumpcode."
   },
   "nav": {
     "posts": "Posts",
@@ -11,7 +11,7 @@
   "hero": {
     "name": "Daniel Saadia",
     "role": "Lead Software Engineer",
-    "intro": "Freelance engineer in Paris since 2015. I design the architecture, grow teams, and set up agentic development workflows built to keep code clean, maintainable, and easy to review."
+    "intro": "Freelance engineer based in Paris, building software since 2015. I design systems, grow teams, and build agentic dev workflows focused on small reviewable changes that don’t trade code quality for speed."
   },
   "sections": {
     "openSource": "Open source",
@@ -30,7 +30,7 @@
     },
     {
       "name": "Radius Principle",
-      "description": "An AI-assisted coding practice to review the change before agents implement it, with three open source skills.",
+      "description": "An AI-assisted coding practice for validating what will change before agents implement it. Three open source skills.",
       "links": [
         { "label": "radiusprinciple.com", "url": "https://radiusprinciple.com" },
         { "label": "GitHub", "url": "https://github.com/danilouli/radius-principle" }
@@ -40,12 +40,12 @@
   "work": [
     {
       "period": "2021 — Present",
-      "company": "Keolis (SNCF subsidiary), Paris",
+      "company": "Keolis (SNCF subsidiary, France’s public railway), Paris",
       "role": "Lead Software Engineer, freelance",
-      "summary": "Built the frontend and API from scratch for a transport-network data visualization app used daily by 10+ city networks (10–80 operators each) and marketing tenders. ECharts, performance-heavy Mapbox maps, and a team of 4 web developers working with the Databricks data team.",
+      "summary": "Built the frontend and API from scratch for a transport-network data visualization app used daily by 10+ city networks (10–80 operators each) and in tender bids. ECharts, performance-heavy Mapbox maps, and a team of 4 web developers working with the Databricks data team.",
       "highlights": [
         "A LangChain agent turns user prompts into custom operational indicators directly inside the app.",
-        "My team and I use Lumpcode and Radius Principle across the full development lifecycle: each feature starts as a ticket, changes are reviewed before implementation, and an agentic workflow opens the pull request through to production (with separate workflows for bugs and refactors)."
+        "My team uses Lumpcode and Radius Principle across the full development lifecycle (features, bugs, and refactors), from ticket to production."
       ]
     },
     {
@@ -67,7 +67,7 @@
       "summary": "Site, marketplace, and online tutoring platform built end to end (500+ teachers, 1,000+ students). Realtime classroom, Stripe Connect payments, serverless AWS API, React Native app; managed 3 developers."
     }
   ],
-  "background": "École 42, ESCP (Master in Management), Université Paris Sorbonne (Licence, Mathematics and Probability). Vue.js Certified Senior Developer.",
+  "background": "École 42, ESCP (Master in Management), Université Paris Sorbonne — Licence (Bachelor’s), Mathematics and Probability. Vue.js Certified Senior Developer.",
   "posts": {
     "title": "Posts",
     "subtitle": "Notes on TypeScript, architecture, and agentic development workflows — occasionally adapted from X, LinkedIn, or dev.to.",

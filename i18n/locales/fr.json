@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Daniel Saadia — Tech Lead TypeScript",
-    "description": "Tech Lead TypeScript basé à Paris. Je développe en full stack depuis 2015, en freelance, créateur de Lumpcode."
+    "description": "Tech Lead TypeScript freelance à Paris. Je développe en full stack depuis 2015 ; créateur de Lumpcode."
   },
   "nav": {
     "posts": "Articles",
@@ -11,7 +11,7 @@
   "hero": {
     "name": "Daniel Saadia",
     "role": "Tech Lead TypeScript",
-    "intro": "Développeur freelance à Paris depuis 2015. Je conçois l’architecture, je fais monter les équipes en compétence et je mets en place un cycle de développement agentique pensé pour garder le code propre, maintenable et facile à relire."
+    "intro": "Développeur freelance basé à Paris, je développe depuis 2015. Je conçois l’architecture, fais monter les équipes en compétence et mets en place des workflows agentiques qui ne sacrifient ni la qualité ni la relecture."
   },
   "sections": {
     "openSource": "Open source",
@@ -22,7 +22,7 @@
   "openSource": [
     {
       "name": "Lumpcode",
-      "description": "Software factory git-first. Git est l’unique barrière et source de vérité : les workflows vont du ticket à la pull request, jusqu’à la production.",
+      "description": "Software factory git-first. Git est le seul garde-fou et l’unique source de vérité : les workflows vont du ticket à la pull request, jusqu’à la mise en production.",
       "links": [
         { "label": "lumpcode.com", "url": "https://lumpcode.com" },
         { "label": "GitHub", "url": "https://github.com/lumpcode/lumpcode" }
@@ -30,7 +30,7 @@
     },
     {
       "name": "Radius Principle",
-      "description": "Pratique de développement assisté par IA pour revoir le changement avant que les agents implémentent ; trois skills open source.",
+      "description": "Pratique de développement assisté par IA pour valider le changement avant que les agents ne l’implémentent. Trois skills open source.",
       "links": [
         { "label": "radiusprinciple.com", "url": "https://radiusprinciple.com" },
         { "label": "GitHub", "url": "https://github.com/danilouli/radius-principle" }
@@ -42,32 +42,32 @@
       "period": "2021 — Présent",
       "company": "Keolis, Paris",
       "role": "Tech Lead, freelance",
-      "summary": "Front et API construits de zéro pour une application de visualisation de réseaux de transport utilisée chaque jour par plus de 10 réseaux (10 à 80 opérateurs chacun) et les appels d’offres. ECharts, cartes Mapbox exigeantes en performance, équipe de 4 développeurs web avec l’équipe data Databricks.",
+      "summary": "Front et API construits de zéro pour une application de visualisation de réseaux de transport utilisée chaque jour par plus de 10 réseaux (10 à 80 opérateurs chacun) et lors des appels d’offres. ECharts, cartes Mapbox exigeantes en performance ; encadrement de 4 développeurs web en lien avec l’équipe data Databricks.",
       "highlights": [
         "Un agent LangChain transforme un prompt utilisateur en indicateurs opérationnels sur mesure dans l’application.",
-        "Avec mon équipe, on utilise Lumpcode et Radius Principle sur tout le cycle de développement : chaque feature part d’un ticket, le changement est revu avant l’implémentation, et un workflow agentique ouvre la pull request jusqu’à la production (avec des workflows dédiés aux bugs et aux refactors)."
+        "L’équipe utilise Lumpcode et Radius Principle sur l’ensemble du cycle de développement (features, bugs et refactors), du ticket jusqu’à la mise en production."
       ]
     },
     {
       "period": "2020 — 2021",
       "company": "ENGIE, Paris",
-      "role": "Développeur Fullstack, freelance",
+      "role": "Développeur full stack, freelance",
       "summary": "Refonte d’une application B2B avec 6 développeurs, 1 QA et 1 DevOps. React, GraphQL, Prisma, AWS Lambda, Okta, TDD et revues de sprint client."
     },
     {
       "period": "2019 — 2020",
       "company": "Meet My Mentor & Ville de Paris",
       "role": "Freelance",
-      "summary": "Build complet d’une plateforme VOD de masterclasses (React, Next.js, GraphQL, MongoDB, AWS), et frontend Vue.js du module de réservation des Services Funéraires de la Ville de Paris."
+      "summary": "Développement de bout en bout d’une plateforme VOD de masterclasses (React, Next.js, GraphQL, MongoDB, AWS), et frontend Vue.js du module de réservation des Services Funéraires de la Ville de Paris."
     },
     {
       "period": "2015 — 2019",
       "company": "Les Sherpas, Paris",
       "role": "Co-fondateur & CTO",
-      "summary": "Conception et développement de bout en bout du site, de la marketplace et d’une plateforme de cours particuliers en ligne (500+ professeurs, plus de 1 000 élèves). Salle temps réel, paiements Stripe Connect, API serverless AWS, app React Native ; management de 3 développeurs."
+      "summary": "Conception et développement de bout en bout du site, de la marketplace et d’une plateforme de cours particuliers en ligne (plus de 500 professeurs et 1 000 élèves). Salle temps réel, paiements Stripe Connect, API serverless AWS, app React Native ; management de 3 développeurs."
     }
   ],
-  "background": "École 42, ESCP (Master in Management), Université Paris Sorbonne (Licence 3 Mathématiques et Probabilités). Certifié Vue.js Senior Developer.",
+  "background": "École 42, ESCP (Master in Management), Université Paris Sorbonne (Licence Mathématiques et Probabilités). Certifié Vue.js Senior Developer.",
   "posts": {
     "title": "Articles",
     "subtitle": "Notes sur TypeScript, l’architecture et le développement assisté par agents — parfois reprises de X, LinkedIn ou dev.to.",
