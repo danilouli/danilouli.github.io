@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Daniel Saadia — Tech Lead TypeScript",
+    "description": "Tech Lead TypeScript basé à Paris. Je développe en full stack depuis 2015, en freelance, créateur de Lumpcode."
+  },
+  "nav": {
+    "posts": "Articles",
+    "home": "Accueil",
+    "switchLabel": "Changer de langue"
+  },
+  "hero": {
+    "name": "Daniel Saadia",
+    "role": "Tech Lead TypeScript",
+    "intro": "Je développe en full stack dans l’écosystème TypeScript depuis 2015, à Paris. En freelance, j’interviens sur l’architecture, la montée en compétence des équipes et la livraison de code."
+  },
+  "sections": {
+    "openSource": "Open source",
+    "selectedWork": "Parcours",
+    "latestPosts": "Derniers articles",
+    "viewAllPosts": "Tous les articles"
+  },
+  "openSource": [
+    {
+      "name": "Lumpcode",
+      "description": "Software factory git-first pour développeurs. Git est l’unique barrière et source de vérité : les workflows vont du ticket à la pull request, jusqu’à la production.",
+      "links": [
+        { "label": "lumpcode.com", "url": "https://lumpcode.com" },
+        { "label": "GitHub", "url": "https://github.com/lumpcode/lumpcode" }
+      ]
+    },
+    {
+      "name": "Radius Principle",
+      "description": "Pratique de développement assisté par IA pour revoir le changement avant que les agents implémentent ; trois skills open source.",
+      "links": [
+        { "label": "radiusprinciple.com", "url": "https://radiusprinciple.com" }
+      ]
+    }
+  ],
+  "work": [
+    {
+      "period": "2021 — Présent",
+      "company": "Keolis, Paris",
+      "role": "Tech Lead, freelance",
+      "summary": "Responsable front et API d’une application de visualisation du réseau de transport, développée de zéro. Utilisée chaque jour par plus de 10 réseaux (10 à 80 opérateurs par réseau) et pour les appels d’offres. Visualisation de données avec ECharts, cartes interactives Mapbox exigeantes en performance. Équipe de 4 développeurs web avec l’équipe data Databricks."
+    },
+    {
+      "period": "2020 — 2021",
+      "company": "ENGIE, Paris",
+      "role": "Développeur Fullstack, freelance",
+      "summary": "Refonte d’une application B2B avec 6 développeurs, 1 QA et 1 DevOps. React, GraphQL, Prisma, AWS Lambda, Okta, TDD et revues de sprint client."
+    },
+    {
+      "period": "2019 — 2020",
+      "company": "Meet My Mentor & Ville de Paris",
+      "role": "Freelance",
+      "summary": "Build complet d’une plateforme VOD de masterclasses (React, Next.js, GraphQL, MongoDB, AWS), et frontend Vue.js du module de réservation des Services Funéraires de la Ville de Paris."
+    },
+    {
+      "period": "2015 — 2019",
+      "company": "Les Sherpas, Paris",
+      "role": "Co-fondateur & CTO",
+      "summary": "Conception et développement de bout en bout du site, de la marketplace et d’une plateforme de cours particuliers en ligne (500+ professeurs, plus de 1 000 élèves). Salle temps réel, paiements Stripe Connect, API serverless AWS, app React Native ; management de 3 développeurs."
+    }
+  ],
+  "background": "École 42, ESCP (Master in Management), Université Paris Sorbonne (Licence 3 Mathématiques et Probabilités). Certifié Vue.js Senior Developer.",
+  "posts": {
+    "title": "Articles",
+    "subtitle": "Notes sur TypeScript, l’architecture et le développement assisté par agents — parfois reprises de X, LinkedIn ou dev.to.",
+    "empty": "Aucun article publié pour le moment.",
+    "backToPosts": "Retour aux articles",
+    "alsoOn": "Aussi publié sur"
+  },
+  "footer": {
+    "location": "Paris, France"
+  }
+}

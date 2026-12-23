@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "title": "Daniel Saadia — Lead Software Engineer",
+    "description": "Lead Software Engineer based in Paris. Building full-stack TypeScript software since 2015, freelance, creator of Lumpcode."
+  },
+  "nav": {
+    "posts": "Posts",
+    "home": "Home",
+    "switchLabel": "Switch language"
+  },
+  "hero": {
+    "name": "Daniel Saadia",
+    "role": "Lead Software Engineer",
+    "intro": "Building full-stack TypeScript software since 2015, based in Paris. I work freelance across architecture, team growth, and hands-on delivery."
+  },
+  "sections": {
+    "openSource": "Open source",
+    "selectedWork": "Selected work",
+    "latestPosts": "Latest posts",
+    "viewAllPosts": "All posts"
+  },
+  "openSource": [
+    {
+      "name": "Lumpcode",
+      "description": "Git-first software factory for developers. Git is the only gate and source of truth — workflows run from ticket to pull request, through to production.",
+      "links": [
+        { "label": "lumpcode.com", "url": "https://lumpcode.com" },
+        { "label": "GitHub", "url": "https://github.com/lumpcode/lumpcode" }
+      ]
+    },
+    {
+      "name": "Radius Principle",
+      "description": "An AI-assisted coding practice to review the change before agents implement it, with three open source skills.",
+      "links": [
+        { "label": "radiusprinciple.com", "url": "https://radiusprinciple.com" }
+      ]
+    }
+  ],
+  "work": [
+    {
+      "period": "2021 — Present",
+      "company": "Keolis (SNCF subsidiary), Paris",
+      "role": "Lead Software Engineer, freelance",
+      "summary": "Owner of the frontend and API for a transport-network data visualization app built from scratch. Used daily by 10+ city networks (10–80 operators each) and for marketing tenders. Data visualizations with ECharts, performance-heavy interactive maps with Mapbox. Team of 4 web developers working closely with the Databricks data team."
+    },
+    {
+      "period": "2020 — 2021",
+      "company": "ENGIE, Paris",
+      "role": "Full-Stack Developer, freelance",
+      "summary": "Rewrite of a B2B application with 6 developers, 1 QA, and 1 DevOps. React, GraphQL, Prisma, AWS Lambda, Okta, TDD, and client sprint reviews."
+    },
+    {
+      "period": "2019 — 2020",
+      "company": "Meet My Mentor & Ville de Paris",
+      "role": "Freelance",
+      "summary": "End-to-end build of a masterclass VOD platform (React, Next.js, GraphQL, MongoDB, AWS), and Vue.js frontend for the Ville de Paris funeral-services booking module."
+    },
+    {
+      "period": "2015 — 2019",
+      "company": "Les Sherpas, Paris",
+      "role": "Co-founder & CTO",
+      "summary": "Site, marketplace, and online tutoring platform built end to end (500+ teachers, 1,000+ students). Realtime classroom, Stripe Connect payments, serverless AWS API, React Native app; managed 3 developers."
+    }
+  ],
+  "background": "École 42, ESCP (Master in Management), Université Paris Sorbonne (Licence, Mathematics and Probability). Vue.js Certified Senior Developer.",
+  "posts": {
+    "title": "Posts",
+    "subtitle": "Notes on TypeScript, architecture, and agentic development workflows — occasionally adapted from X, LinkedIn, or dev.to.",
+    "empty": "No posts published yet.",
+    "backToPosts": "Back to posts",
+    "alsoOn": "Also published on"
+  },
+  "footer": {
+    "location": "Paris, France"
+  }
+}
