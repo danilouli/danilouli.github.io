@@ -22,7 +22,7 @@
   "openSource": [
     {
       "name": "Lumpcode",
-      "description": "Software factory git-first pour développeurs. Git est l’unique barrière et source de vérité : les workflows vont du ticket à la pull request, jusqu’à la production. Utilisée en production sur tout le cycle de développement de l’application que je pilote chez Keolis.",
+      "description": "Software factory git-first. Git est l’unique barrière et source de vérité : les workflows vont du ticket à la pull request, jusqu’à la production. Utilisée en production sur tout le cycle de développement de l’application que je pilote chez Keolis.",
       "links": [
         { "label": "lumpcode.com", "url": "https://lumpcode.com" },
         { "label": "GitHub", "url": "https://github.com/lumpcode/lumpcode" }

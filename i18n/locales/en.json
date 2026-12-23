@@ -22,7 +22,7 @@
   "openSource": [
     {
       "name": "Lumpcode",
-      "description": "Git-first software factory for developers. Git is the only gate and source of truth — workflows run from ticket to pull request, through to production. Used in production across the full development lifecycle of the Keolis app I lead.",
+      "description": "Git-first software factory. Git is the only gate and source of truth — workflows run from ticket to pull request, through to production. Used in production across the full development lifecycle of the Keolis app I lead.",
       "links": [
         { "label": "lumpcode.com", "url": "https://lumpcode.com" },
         { "label": "GitHub", "url": "https://github.com/lumpcode/lumpcode" }
